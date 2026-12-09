@@ -30,6 +30,9 @@ cask "spooky-view" do
       2. Open System Settings > Privacy & Security, scroll to the message about
          "SpookyView" and click Open Anyway, then confirm with your password.
 
+    If macOS still says it cannot check the app for malware, remove the download flag once:
+      xattr -dr com.apple.quarantine /Applications/SpookyView.app
+
     Then grant two permissions in System Settings > Privacy & Security:
       - Screen & System Audio Recording (required): turn on Spooky View for Mac.
       - Accessibility (recommended): needed for hotkeys and window-type rules.
