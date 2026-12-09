@@ -1,6 +1,6 @@
 cask "spooky-view" do
-  version "1.0.1"
-  sha256 "fb4bea60104f7c95867b68d128a7b082d3ba7a01f876f1770c986081970efde7"
+  version "1.1.0"
+  sha256 "67470e1ffeef272a68f4f3cd2c4f208893ca11ea2b2c4efd84c5467a0534f361"
 
   url "https://github.com/thewyattbrocato/spooky-view-mac/releases/download/v#{version}/SpookyView-#{version}.dmg"
   name "Spooky View for Mac"
@@ -12,6 +12,7 @@ cask "spooky-view" do
     strategy :github_latest
   end
 
+  auto_updates true
   depends_on macos: ">= :sonoma"
 
   app "SpookyView.app"
